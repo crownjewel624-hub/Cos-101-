@@ -26,3 +26,4 @@ if word not in tiv_dictionary:
 else:
     print(tiv_dictionary[word])
 
+
