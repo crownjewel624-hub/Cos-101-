@@ -24,6 +24,8 @@ word = input("Enter a Tiv word: ").lower()
 if word not in tiv_dictionary:
     print(f"Sorry, we don't have {word} in the dictionary")
 else:
-    print(tiv_dictionary[word])
+    print(tiv_dictionary[word]) 
+
+
 
 
